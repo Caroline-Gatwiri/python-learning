@@ -1,0 +1,32 @@
+"""
+Please write a program which asks the user for a string and then prints out a frame of * characters with the word in the centre. The width of the frame should be 30 characters. You may assume the input string will always fit inside the frame.
+
+If the length of the input string is an odd number, you may print out the word in either of the two possible centre locations.
+
+Sample output
+Word: testing
+
+******************************
+*          testing           *
+******************************
+Sample output
+Word: python
+
+******************************
+*           python           *
+******************************
+"""
+string = input("Word: ")
+frame = "*"
+length = len(string)
+space = 30
+spaces = ((28-length)//2)
+print(frame *space)
+
+
+if (28-length)%2 == 0:
+    print("*" + " " * spaces + string + " " * spaces + "*")
+else:
+    print("*" + " " * spaces + string + " " * spaces + " " + "*")
+
+print(frame *space)
