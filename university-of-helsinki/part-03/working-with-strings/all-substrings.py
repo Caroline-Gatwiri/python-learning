@@ -40,10 +40,15 @@ h
 string = input("Please type in a word: ")
 character = input("Please type in a character: ")
 
-index = string.find(character)
-result =string[index:index+3]
-length =len(string) - index
+while True:
+    index = string.find(character)
 
-if index >=0:
+    if index == -1:
+        break
+    result = string[index:index + 3]
+    length = len(string) - index
+
     if length >= 3:
         print(result)
+
+    string = string[index+1:]
